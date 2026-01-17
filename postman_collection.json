@@ -1,0 +1,36 @@
+{
+    "info": {
+        "name": "BE App API",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Init DB",
+            "request": {
+                "method": "POST",
+                "url": "{{base_url}}/api/init-db"
+            }
+        },
+        {
+            "name": "Summary",
+            "request": {
+                "method": "GET",
+                "url": "{{base_url}}/api/summary"
+            }
+        },
+        {
+            "name": "Entries",
+            "request": {
+                "method": "GET",
+                "url": "{{base_url}}/api/entries"
+            }
+        },
+        {
+            "name": "Health",
+            "request": {
+                "method": "GET",
+                "url": "{{base_url}}/health"
+            }
+        }
+    ]
+}
